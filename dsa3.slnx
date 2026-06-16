@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dsa3/dsa3.vcxproj" Id="7bf37882-bb3a-4038-8ed6-62147059f3fb" />
+</Solution>
